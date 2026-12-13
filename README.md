@@ -1,6 +1,9 @@
 # DATS-4001-Capstone-Pandey
 
-## Aquatic Wildlife Threat Analysis
+## Aquatic Wildlife Threat Analysis 
+### Author: Varun Pandey, DATS 4001-Data Science Capstone, George Washington University
+
+
 ### Project Overview
 This analysis' aim was to examine patterns in aquatic biodiversity and conservation status using data science and machine learning techniques. The goal is to investigate relationships between aquatic species characteristics, environmental conditions, habitats, and conservation status to better understand factors associated with threatened aquatic wildlife. 
 
@@ -20,4 +23,26 @@ Variables include:
 - Environmental Characteristics: Water temperature, salinity, pH, and observation depth.
 - Biological Measurements: Body length, body weight, estimated age, and diet.
 - Conservation Information: IUCN conservation status.
+
+### Repository Structure
+The repository contains the following folders:
+- CSV/: Contains the original aquatic wildlife dataset
+- Code/: Contains the Juypter Notebooks used for data pre-processing, exploratory analysis, and modeling.
+
+### Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- GitHub
+
+### How to Run this Project
+- Clone or download this repository.
+- Install required Python libraries
+- Open the Jupyter Notebooks located in the Code folder.
+- Download the dataset available in the CSV folder.
+- Run the notebook cells to reproduce the analysis.
 
